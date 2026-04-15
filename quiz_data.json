@@ -1,0 +1,52 @@
+[
+    {
+        "question": "What is the correct way to create a function in Python?",
+        "options": [
+            "function myFunction():",
+            "def myFunction():",
+            "create myFunction():",
+            "func myFunction():"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Which data type is immutable in Python?",
+        "options": [
+            "List",
+            "Dictionary",
+            "Tuple",
+            "Set"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "How do you start a comment in Python?",
+        "options": [
+            "//",
+            "/*",
+            "#",
+            "--"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "What is the output of 2 ** 3?",
+        "options": [
+            "6",
+            "8",
+            "9",
+            "5"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Which keyword is used for exception handling in Python?",
+        "options": [
+            "catch",
+            "try",
+            "except",
+            "throw"
+        ],
+        "answer": 2
+    }
+]
